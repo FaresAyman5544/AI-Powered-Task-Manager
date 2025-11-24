@@ -1,0 +1,16 @@
+streamlit
+langchain
+langchain-core
+langchain-groq
+pydantic
+sentence-transformers
+faiss-cpu
+numpy
+pandas
+pyngrok
+python-dateutil
+typing-extensions
+tqdm
+matplotlib
+seaborn
+python-dotenv

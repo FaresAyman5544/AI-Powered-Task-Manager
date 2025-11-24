@@ -1,0 +1,110 @@
+{
+    "2025-11-24": [
+        {
+            "name": "meeting with final project team",
+            "description": "meeting to show our project update\nconversation between honda and the doc",
+            "priority": "Low",
+            "due": "",
+            "tags": [],
+            "status": "Done",
+            "created_date": "2025-11-24",
+            "due_date": "",
+            "estimated_time": ""
+        },
+        {
+            "name": "meeting with final project team",
+            "description": "meeting to show our project update\nconversation between honda and the doc",
+            "priority": "Medium",
+            "due": "2025-11-29",
+            "tags": [],
+            "status": "In progress",
+            "created_date": "2025-11-24",
+            "due_date": "",
+            "estimated_time": ""
+        },
+        {
+            "name": "meeting with D/Ahmed ",
+            "description": "Reviewing networking material before the final exam",
+            "tags": [
+                "Final"
+            ],
+            "priority": 1,
+            "created_date": "2025-11-24",
+            "due_date": "2025-11-26",
+            "status": "To do",
+            "estimated_time": "2 hour"
+        },
+        {
+            "name": "Project team interview",
+            "description": "Follow up on our progress in the graduation project\n",
+            "tags": [
+                "Project"
+            ],
+            "priority": 2,
+            "created_date": "2025-11-24",
+            "due_date": "2025-11-25",
+            "status": "To do",
+            "estimated_time": "2 hour"
+        },
+        {
+            "name": " visit",
+            "description": "Visiting an old friend in the military",
+            "tags": [
+                "visit"
+            ],
+            "priority": 1,
+            "created_date": "2025-11-24",
+            "due_date": "2025-11-29",
+            "status": "To do",
+            "estimated_time": "4 huor"
+        },
+        {
+            "name": " Project discussion",
+            "description": "\nDiscuss a project with Tips",
+            "tags": [
+                "discussion"
+            ],
+            "priority": 1,
+            "created_date": "2025-11-24",
+            "due_date": "2025-11-29",
+            "status": "To do",
+            "estimated_time": "4 huor"
+        },
+        {
+            "name": "coding",
+            "description": "Self development every day",
+            "tags": [
+                "self"
+            ],
+            "priority": 1,
+            "created_date": "2025-11-24",
+            "due_date": "2025-11-29",
+            "status": "In progress",
+            "estimated_time": "1 huor"
+        },
+        {
+            "name": "قرآن",
+            "description": "حفظ صفحتان من القرآن الكريم تلاوة وتفسير",
+            "tags": [
+                "حفظ"
+            ],
+            "priority": 1,
+            "created_date": "2025-11-24",
+            "due_date": "2025-11-25",
+            "status": "In progress",
+            "estimated_time": "2 hour"
+        },
+        {
+            "name": "I read a book today",
+            "description": "I read 'Rich Dad Poor Dad' from page 103 to page 201",
+            "tags": [
+                "Reading"
+            ],
+            "priority": 5,
+            "created_date": "2025-11-24",
+            "due_date": "2025-11-24",
+            "status": "Done",
+            "estimated_time": "1 hour"
+        }
+    ]
+}
